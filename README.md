@@ -21,7 +21,8 @@ An interactive visualization and performance analysis tool that compares Binary 
 - Performance Analysis
 
 ## Project Screenshot
-Add your project screenshot here.
+<img width="2456" height="2626" alt="bst-vs-rbt-analyzer" src="https://github.com/user-attachments/assets/b05c6f2f-b24b-4340-b402-2515439b4795" />
+
 
 ## How to Run
 1. Download or clone this repository.
